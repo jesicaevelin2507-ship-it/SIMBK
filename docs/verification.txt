@@ -1,0 +1,17 @@
+Database: sqlite
+✔ Workspace, create, read, update, validation and soft archive (342.5619ms)
+✔ Master dan rangkaian layanan konseling (350.6903ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 900.8361
+
+{
+  "screenshots": 6,
+  "uiCrud": "passed",
+  "pageErrors": []
+}
